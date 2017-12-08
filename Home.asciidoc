@@ -8,19 +8,24 @@ buið
 
 
 vantar 
+
 1. millisetja mario og mario mynd
 2. finna upplýsingar fyrir mario leikinn
 
 1.12.2017
 buið
+
 1. mikið af upplýsingum um mario
 
 vantar
+
 1. meira i css
 
 6.12.2017
 buið
+
 1. upplýsingar um mario
 
 vantar
+
 1 aðeins meira í css
