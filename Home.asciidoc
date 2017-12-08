@@ -1,6 +1,7 @@
 Lokaverk
 29.11.2017
 buið 
+
 1. setja mario background mynd yfir allan skjáinn
 2. mikið af html er búið eftir er css
 3. finna mario gif
